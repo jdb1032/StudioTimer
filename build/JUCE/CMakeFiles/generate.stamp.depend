@@ -1,0 +1,12 @@
+# CMake generation dependency list for this directory.
+D:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.30/Modules/BasicConfigVersion-ExactVersion.cmake.in
+D:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.30/Modules/CMakeDependentOption.cmake
+D:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.30/Modules/CMakePackageConfigHelpers.cmake
+D:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.30/Modules/WriteBasicConfigVersionFile.cmake
+D:/Program Files/Plugin Dev/StudioTimer/JUCE/CMakeLists.txt
+D:/Program Files/Plugin Dev/StudioTimer/JUCE/extras/Build/CMake/JUCECheckAtomic.cmake
+D:/Program Files/Plugin Dev/StudioTimer/JUCE/extras/Build/CMake/JUCEConfig.cmake.in
+D:/Program Files/Plugin Dev/StudioTimer/JUCE/extras/Build/CMake/JUCEHelperTargets.cmake
+D:/Program Files/Plugin Dev/StudioTimer/JUCE/extras/Build/CMake/JUCEModuleSupport.cmake
+D:/Program Files/Plugin Dev/StudioTimer/JUCE/extras/Build/CMake/JUCEUtils.cmake
+D:/Program Files/Plugin Dev/StudioTimer/build/CMakeFiles/cmake.verify_globs

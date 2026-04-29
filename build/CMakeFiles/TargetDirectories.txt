@@ -1,0 +1,15 @@
+D:/Program Files/Plugin Dev/StudioTimer/build/CMakeFiles/StudioTimerCore.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/CMakeFiles/StudioTimer.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/CMakeFiles/StudioTimer_All.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/CMakeFiles/StudioTimer_Standalone.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/CMakeFiles/StudioTimer_rc_lib.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/CMakeFiles/StudioTimer_VST3.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/CMakeFiles/juce_vst3_helper.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/CMakeFiles/INSTALL.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/CMakeFiles/ALL_BUILD.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/CMakeFiles/ZERO_CHECK.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/CMakeFiles/INSTALL.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/CMakeFiles/ALL_BUILD.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/modules/CMakeFiles/INSTALL.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/extras/Build/CMakeFiles/INSTALL.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/extras/Build/juceaide/CMakeFiles/INSTALL.dir

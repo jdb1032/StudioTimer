@@ -1,0 +1,7 @@
+D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/INSTALL.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/ALL_BUILD.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/ZERO_CHECK.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/modules/CMakeFiles/INSTALL.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/extras/Build/CMakeFiles/INSTALL.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/extras/Build/juceaide/CMakeFiles/juceaide.dir
+D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/extras/Build/juceaide/CMakeFiles/INSTALL.dir
