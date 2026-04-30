@@ -39,8 +39,8 @@
 namespace ProjectInfo
 {
     const char* const  projectName    = "Studio Timer";
-    const char* const  companyName    = "YourCompany";
-    const char* const  versionString  = "1.0.0";
-    const int          versionNumber  =  0x10000;
+    const char* const  companyName    = "1032 Studios";
+    const char* const  versionString  = "1.0.1";
+    const int          versionNumber  =  0x10001;
 }
 #endif

@@ -24,7 +24,7 @@ events:
       The output was:
       0
       MSBuild version 17.13.9+e0f243f1e for .NET Framework
-      Build started 2026-04-29 1:03:56 PM.
+      Build started 2026-04-29 11:25:30 PM.
       
       Project "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\3.30.5-msvc23\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
       PrepareForBuild:
@@ -53,7 +53,7 @@ events:
           0 Warning(s)
           0 Error(s)
       
-      Time Elapsed 00:00:00.47
+      Time Elapsed 00:00:00.49
       
       
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
@@ -79,7 +79,7 @@ events:
       The output was:
       0
       MSBuild version 17.13.9+e0f243f1e for .NET Framework
-      Build started 2026-04-29 1:03:57 PM.
+      Build started 2026-04-29 11:25:31 PM.
       
       Project "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\3.30.5-msvc23\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
       PrepareForBuild:
@@ -108,7 +108,7 @@ events:
           0 Warning(s)
           0 Error(s)
       
-      Time Elapsed 00:00:00.47
+      Time Elapsed 00:00:00.52
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -127,8 +127,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-3z0r7c"
-      binary: "D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-3z0r7c"
+      source: "D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-eez1zv"
+      binary: "D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-eez1zv"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
       CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
@@ -137,40 +137,40 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-3z0r7c'
+        Change Dir: 'D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-eez1zv'
         
-        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_7a2bc.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f9a43.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.13.9+e0f243f1e for .NET Framework
-        Build started 2026-04-29 1:03:57 PM.
+        Build started 2026-04-29 11:25:31 PM.
         
-        Project "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-3z0r7c\\cmTC_7a2bc.vcxproj" on node 1 (default targets).
+        Project "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-eez1zv\\cmTC_f9a43.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_7a2bc.dir\\Debug\\".
+          Creating directory "cmTC_f9a43.dir\\Debug\\".
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-3z0r7c\\Debug\\".
-          Creating directory "cmTC_7a2bc.dir\\Debug\\cmTC_7a2bc.tlog\\".
+          Creating directory "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-eez1zv\\Debug\\".
+          Creating directory "cmTC_f9a43.dir\\Debug\\cmTC_f9a43.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_7a2bc.dir\\Debug\\cmTC_7a2bc.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_7a2bc.dir\\Debug\\cmTC_7a2bc.tlog\\unsuccessfulbuild".
+          Creating "cmTC_f9a43.dir\\Debug\\cmTC_f9a43.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_f9a43.dir\\Debug\\cmTC_f9a43.tlog\\unsuccessfulbuild".
         ClCompile:
-          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_7a2bc.dir\\Debug\\\\" /Fd"cmTC_7a2bc.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.30\\Modules\\CMakeCCompilerABI.c"
+          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_f9a43.dir\\Debug\\\\" /Fd"cmTC_f9a43.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.30\\Modules\\CMakeCCompilerABI.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.43.34808 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_7a2bc.dir\\Debug\\\\" /Fd"cmTC_7a2bc.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.30\\Modules\\CMakeCCompilerABI.c"
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_f9a43.dir\\Debug\\\\" /Fd"cmTC_f9a43.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.30\\Modules\\CMakeCCompilerABI.c"
           CMakeCCompilerABI.c
         Link:
-          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-3z0r7c\\Debug\\cmTC_7a2bc.exe" /INCREMENTAL /ILK:"cmTC_7a2bc.dir\\Debug\\cmTC_7a2bc.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-3z0r7c/Debug/cmTC_7a2bc.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-3z0r7c/Debug/cmTC_7a2bc.lib" /MACHINE:X64  /machine:x64 cmTC_7a2bc.dir\\Debug\\CMakeCCompilerABI.obj
-          cmTC_7a2bc.vcxproj -> D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-3z0r7c\\Debug\\cmTC_7a2bc.exe
+          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-eez1zv\\Debug\\cmTC_f9a43.exe" /INCREMENTAL /ILK:"cmTC_f9a43.dir\\Debug\\cmTC_f9a43.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-eez1zv/Debug/cmTC_f9a43.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-eez1zv/Debug/cmTC_f9a43.lib" /MACHINE:X64  /machine:x64 cmTC_f9a43.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_f9a43.vcxproj -> D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-eez1zv\\Debug\\cmTC_f9a43.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_7a2bc.dir\\Debug\\cmTC_7a2bc.tlog\\unsuccessfulbuild".
-          Touching "cmTC_7a2bc.dir\\Debug\\cmTC_7a2bc.tlog\\cmTC_7a2bc.lastbuildstate".
-        Done Building Project "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-3z0r7c\\cmTC_7a2bc.vcxproj" (default targets).
+          Deleting file "cmTC_f9a43.dir\\Debug\\cmTC_f9a43.tlog\\unsuccessfulbuild".
+          Touching "cmTC_f9a43.dir\\Debug\\cmTC_f9a43.tlog\\cmTC_f9a43.lastbuildstate".
+        Done Building Project "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-eez1zv\\cmTC_f9a43.vcxproj" (default targets).
         
         Build succeeded.
             0 Warning(s)
             0 Error(s)
         
-        Time Elapsed 00:00:00.48
+        Time Elapsed 00:00:00.46
         
       exitCode: 0
   -
@@ -210,8 +210,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-n7mqde"
-      binary: "D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-n7mqde"
+      source: "D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-uz2dal"
+      binary: "D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-uz2dal"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
@@ -221,34 +221,34 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-n7mqde'
+        Change Dir: 'D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-uz2dal'
         
-        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e340f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_220ac.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.13.9+e0f243f1e for .NET Framework
-        Build started 2026-04-29 1:03:58 PM.
+        Build started 2026-04-29 11:25:32 PM.
         
-        Project "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-n7mqde\\cmTC_e340f.vcxproj" on node 1 (default targets).
+        Project "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-uz2dal\\cmTC_220ac.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_e340f.dir\\Debug\\".
+          Creating directory "cmTC_220ac.dir\\Debug\\".
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-n7mqde\\Debug\\".
-          Creating directory "cmTC_e340f.dir\\Debug\\cmTC_e340f.tlog\\".
+          Creating directory "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-uz2dal\\Debug\\".
+          Creating directory "cmTC_220ac.dir\\Debug\\cmTC_220ac.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_e340f.dir\\Debug\\cmTC_e340f.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_e340f.dir\\Debug\\cmTC_e340f.tlog\\unsuccessfulbuild".
+          Creating "cmTC_220ac.dir\\Debug\\cmTC_220ac.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_220ac.dir\\Debug\\cmTC_220ac.tlog\\unsuccessfulbuild".
         ClCompile:
-          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_e340f.dir\\Debug\\\\" /Fd"cmTC_e340f.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp"
+          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_220ac.dir\\Debug\\\\" /Fd"cmTC_220ac.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.43.34808 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_e340f.dir\\Debug\\\\" /Fd"cmTC_e340f.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp"
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_220ac.dir\\Debug\\\\" /Fd"cmTC_220ac.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp"
           CMakeCXXCompilerABI.cpp
         Link:
-          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-n7mqde\\Debug\\cmTC_e340f.exe" /INCREMENTAL /ILK:"cmTC_e340f.dir\\Debug\\cmTC_e340f.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-n7mqde/Debug/cmTC_e340f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-n7mqde/Debug/cmTC_e340f.lib" /MACHINE:X64  /machine:x64 cmTC_e340f.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_e340f.vcxproj -> D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-n7mqde\\Debug\\cmTC_e340f.exe
+          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-uz2dal\\Debug\\cmTC_220ac.exe" /INCREMENTAL /ILK:"cmTC_220ac.dir\\Debug\\cmTC_220ac.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-uz2dal/Debug/cmTC_220ac.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/Program Files/Plugin Dev/StudioTimer/build/JUCE/tools/CMakeFiles/CMakeScratch/TryCompile-uz2dal/Debug/cmTC_220ac.lib" /MACHINE:X64  /machine:x64 cmTC_220ac.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_220ac.vcxproj -> D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-uz2dal\\Debug\\cmTC_220ac.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_e340f.dir\\Debug\\cmTC_e340f.tlog\\unsuccessfulbuild".
-          Touching "cmTC_e340f.dir\\Debug\\cmTC_e340f.tlog\\cmTC_e340f.lastbuildstate".
-        Done Building Project "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-n7mqde\\cmTC_e340f.vcxproj" (default targets).
+          Deleting file "cmTC_220ac.dir\\Debug\\cmTC_220ac.tlog\\unsuccessfulbuild".
+          Touching "cmTC_220ac.dir\\Debug\\cmTC_220ac.tlog\\cmTC_220ac.lastbuildstate".
+        Done Building Project "D:\\Program Files\\Plugin Dev\\StudioTimer\\build\\JUCE\\tools\\CMakeFiles\\CMakeScratch\\TryCompile-uz2dal\\cmTC_220ac.vcxproj" (default targets).
         
         Build succeeded.
             0 Warning(s)

@@ -52,9 +52,9 @@ target_compile_features(StudioTimerCore PUBLIC cxx_std_17)
 #  JUCE plugin target
 # ============================================================
 juce_add_plugin(StudioTimer
-    VERSION                     "1.0.0"
-    COMPANY_NAME                "YourCompany"
-    COMPANY_COPYRIGHT           "Copyright 2025 YourCompany"
+    VERSION                     "1.0.1"
+    COMPANY_NAME                "1032 Studios"
+    COMPANY_COPYRIGHT           "Copyright 2025 1032 Studios"
     PLUGIN_MANUFACTURER_CODE    "Ycmp"
     PLUGIN_CODE                 "StTm"
     FORMATS                     VST3 Standalone   # Add AAX once SDK is licensed

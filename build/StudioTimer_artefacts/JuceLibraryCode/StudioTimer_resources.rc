@@ -9,18 +9,18 @@
 #include <windows.h>
 
 VS_VERSION_INFO VERSIONINFO
-FILEVERSION  1,0,0,0
+FILEVERSION  1,0,1,0
 BEGIN
   BLOCK "StringFileInfo"
   BEGIN
     BLOCK "040904E4"
     BEGIN
-      VALUE "CompanyName",  "YourCompany\0"
-      VALUE "LegalCopyright",  "Copyright 2025 YourCompany\0"
+      VALUE "CompanyName",  "1032 Studios\0"
+      VALUE "LegalCopyright",  "Copyright 2025 1032 Studios\0"
       VALUE "FileDescription",  "Studio Timer\0"
-      VALUE "FileVersion",  "1.0.0\0"
+      VALUE "FileVersion",  "1.0.1\0"
       VALUE "ProductName",  "Studio Timer\0"
-      VALUE "ProductVersion",  "1.0.0\0"
+      VALUE "ProductVersion",  "1.0.1\0"
     END
   END
 

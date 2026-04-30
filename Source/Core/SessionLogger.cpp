@@ -6,7 +6,6 @@
 #include <fstream>
 #include <iomanip>
 #include <sstream>
-#include <stdexcept>
 
 using namespace std::chrono;
 
@@ -63,7 +62,7 @@ std::string SessionLogger::msToHMS(int64_t ms)
 //  SessionRecord helpers
 // ============================================================
 
-std::string SessionRecord::startDateStr()  const { return SessionLogger::epochToDateStr(startEpochSec);  } // NOLINT: friend access via static
+std::string SessionRecord::startDateStr()  const { return SessionLogger::epochToDateStr(startEpochSec); }
 std::string SessionRecord::startTimeStr()  const { return SessionLogger::epochToTimeStr(startEpochSec); }
 std::string SessionRecord::endTimeStr()    const { return SessionLogger::epochToTimeStr(endEpochSec);   }
 std::string SessionRecord::activeDurStr()  const { return SessionLogger::msToHMS(activeMs); }
@@ -90,8 +89,6 @@ void SessionLogger::loadFromDisk(const std::string& filePath)
     std::ifstream in(filePath);
     if (!in.is_open()) return;
 
-    // Simple JSON-lines parser for our known format.
-    // Each line: {"id":1,"project":"...","tag":"...","start":0,"end":0,"total":0,"active":0,"idle":0}
     std::string line;
     while (std::getline(in, line))
     {
@@ -101,7 +98,7 @@ void SessionLogger::loadFromDisk(const std::string& filePath)
             auto pos = line.find("\"" + key + "\":");
             if (pos == std::string::npos) return 0;
             pos += key.size() + 3;
-            return std::stoll(line.substr(pos));
+            try { return std::stoll(line.substr(pos)); } catch(...) { return 0; }
         };
 
         auto readStr = [&](const std::string& key) -> std::string {
@@ -128,7 +125,6 @@ void SessionLogger::loadFromDisk(const std::string& filePath)
         m_sessions.push_back(std::move(rec));
     }
 
-    // Keep newest first
     std::sort(m_sessions.begin(), m_sessions.end(),
               [](const SessionRecord& a, const SessionRecord& b){
                   return a.startEpochSec > b.startEpochSec;
@@ -148,7 +144,6 @@ void SessionLogger::beginSession(const std::string& projectName)
     rec.projectName   = projectName.empty() ? m_pendingProject : projectName;
     rec.tag           = m_pendingTag;
     rec.startEpochSec = nowEpochSec();
-
     m_active = rec;
 }
 
@@ -156,7 +151,6 @@ void SessionLogger::updateInProgress(int64_t totalMs, int64_t activeMs)
 {
     std::lock_guard<std::mutex> lock(m_mutex);
     if (!m_active.has_value()) return;
-
     m_active->totalMs  = totalMs;
     m_active->activeMs = activeMs;
     m_active->idleMs   = totalMs - activeMs;
@@ -165,8 +159,10 @@ void SessionLogger::updateInProgress(int64_t totalMs, int64_t activeMs)
 void SessionLogger::endSession(int64_t totalMs, int64_t activeMs,
                                 const std::string& tag)
 {
-    SessionRecord finalized;
+    // Skip zero-duration ghost sessions (e.g. reset immediately after start)
+    if (totalMs <= 0 && activeMs <= 0) return;
 
+    SessionRecord finalized;
     {
         std::lock_guard<std::mutex> lock(m_mutex);
         if (!m_active.has_value()) return;
@@ -181,7 +177,6 @@ void SessionLogger::endSession(int64_t totalMs, int64_t activeMs,
         m_sessions.insert(m_sessions.begin(), finalized);
         m_active.reset();
     }
-
     persistRecord(finalized);
 }
 
@@ -215,10 +210,9 @@ int64_t SessionLogger::totalActiveMsOnDate(const std::string& date) const
     return total;
 }
 
-int64_t SessionLogger::totalActiveMsInWeekOf(const std::string& /*date*/) const
+int64_t SessionLogger::totalActiveMsInWeekOf(const std::string&) const
 {
-    // TODO: implement ISO week grouping
-    return 0;
+    return 0; // TODO: ISO week grouping
 }
 
 bool SessionLogger::hasActiveSession() const
@@ -248,21 +242,41 @@ void SessionLogger::setTag(const std::string& tag)
 }
 
 // ============================================================
-//  Persistence  (JSON-lines append)
+//  Data management
+// ============================================================
+
+void SessionLogger::clearAll()
+{
+    std::lock_guard<std::mutex> lock(m_mutex);
+    m_sessions.clear();
+    m_active.reset();
+    m_nextId = 1;
+
+    // Truncate the file on disk
+    if (!m_logFilePath.empty())
+        std::ofstream(m_logFilePath, std::ios::trunc); // open+close truncates
+}
+
+std::string SessionLogger::getLogFilePath() const
+{
+    std::lock_guard<std::mutex> lock(m_mutex);
+    return m_logFilePath;
+}
+
+// ============================================================
+//  Persistence
 // ============================================================
 
 void SessionLogger::persistRecord(const SessionRecord& rec)
 {
     if (m_logFilePath.empty()) return;
-
     std::ofstream out(m_logFilePath, std::ios::app);
     if (!out.is_open()) return;
 
-    // Minimal hand-rolled JSON – avoids pulling in a JSON library
     out << "{"
-        << "\"id\":"       << rec.id            << ","
-        << "\"project\":\"" << rec.projectName  << "\","
-        << "\"tag\":\""     << rec.tag          << "\","
+        << "\"id\":"        << rec.id            << ","
+        << "\"project\":\"" << rec.projectName   << "\","
+        << "\"tag\":\""     << rec.tag           << "\","
         << "\"start\":"     << rec.startEpochSec << ","
         << "\"end\":"       << rec.endEpochSec   << ","
         << "\"total\":"     << rec.totalMs       << ","
